@@ -1,0 +1,17 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Run Server",
+      "type": "java",
+      "request": "launch",
+      "mainClass": "Server.ChatServer"
+    },
+    {
+      "name": "Run Client",
+      "type": "java",
+      "request": "launch",
+      "mainClass": "Client.ChatGUI"
+    }
+  ]
+}
